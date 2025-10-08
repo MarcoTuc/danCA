@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: danca
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: imageio[ffmpeg]>=2.37.0
+Requires-Dist: ipykernel>=6.30.1
+Requires-Dist: jax>=0.7.2
+Requires-Dist: matplotlib>=3.10.6
+Requires-Dist: networkx>=3.5
+Requires-Dist: numpy>=2.3.3
+Requires-Dist: pygame>=2.6.1

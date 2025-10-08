@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/danca/__init__.py
+src/danca/agents.py
+src/danca/main.py
+src/danca/visualize.py
+src/danca/world.py
+src/danca.egg-info/PKG-INFO
+src/danca.egg-info/SOURCES.txt
+src/danca.egg-info/dependency_links.txt
+src/danca.egg-info/requires.txt
+src/danca.egg-info/top_level.txt
